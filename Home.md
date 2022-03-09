@@ -1,6 +1,6 @@
 Welcome to the TopoX10 wiki!
 
-Instructions.[/b]
+**Instructions.**
 
 First thing, while in Sketcher don't use the "Auto update" option in the Combo view panel, it can cause a TNP event just by adding one extra edge.
 
