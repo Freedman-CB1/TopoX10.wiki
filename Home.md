@@ -3,7 +3,7 @@ Welcome to the TopoX10 wiki!
 **The positive and the negative:** 
 _The positive_: Using the concept "Sketch-on-face" I think is the best way to create models. This macro allows you to use FreeCAD and design using sketch-on-face without having a topolocical naming problem (TNP) when designing a model.
 
-_The negative_: This macro will only help (from what I see) with the initial phase of modeling/prototyping. Because of TNP the vertex and lines will continue to get renumbered. This means that some very important parts of FreeCAD can't be used reliably like TechDraw, Datum objects, external geometry. Most users can work around many things but TechDraw is very important and the drawings will get messed up if new edges are added to a model.   
+_The negative_: The macro can give you some stability adding/moving features during design. Once you get to the point of adding fillets or drawings (TechDraw) you can't add any more edges to the early model, you can still add stuff, just don't edit something previously created. Because of TNP the vertex and lines will continue to get renumbered. This means that some very important parts of FreeCAD can't be used reliably like Datum objects, external geometry. Most users can work around many things but TechDraw is very important and the drawings will get messed up if new edges are added to a model on a previously generated feature. For instance you can _create a new sketch_ on a face and make ahole anywhere, this is pf coarse add new edges, but not to a previous feature.    
 
 **Instructions.**
 
