@@ -1,5 +1,10 @@
 Welcome to the TopoX10 wiki!
 
+**The positive and the negative:** 
+_The positive_: Using the concept "Sketch-on-face" I think is the best way to create models. This macro allows you use FreeCAD and design using sketch-on-face without having a topolocical naming problem (TNP) when designing a model.
+
+_The negative_: This macro will only help (from what I see) with the initial phase of modeling/prototyping. Because of TNP the vertex and lines will continue to get renumbered. This means that some very important parts of FreeCAD can't be used reliably like TechDraw, Datum objects, external geometry. Most users can work around many things but TechDraw is very important and the drawings will get messed up if new edges are added to a model.   
+
 **Instructions.**
 
 First thing, while in Sketcher don't use the "Auto update" option in the Combo view panel, it can cause a TNP event just by adding one extra edge. Instead we will be using the bottom button of the dialog "Update Model".
